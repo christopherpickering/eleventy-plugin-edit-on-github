@@ -35,7 +35,7 @@
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0",
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@semantic-release/changelog": "^6.0.3",
     "@semantic-release/git": "^10.0.1",
     "semantic-release": "^25.0.9"
